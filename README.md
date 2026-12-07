@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/rishith3110/Leetcode-problems/tree/master/0033-search-in-rotated-sorted-array) |
+| [0066-plus-one](https://github.com/rishith3110/Leetcode-problems/tree/master/0066-plus-one) |
 | [0128-longest-consecutive-sequence](https://github.com/rishith3110/Leetcode-problems/tree/master/0128-longest-consecutive-sequence) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/rishith3110/Leetcode-problems/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0496-next-greater-element-i](https://github.com/rishith3110/Leetcode-problems/tree/master/0496-next-greater-element-i) |
@@ -58,6 +59,7 @@
 ## Math
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/rishith3110/Leetcode-problems/tree/master/0066-plus-one) |
 | [0412-fizz-buzz](https://github.com/rishith3110/Leetcode-problems/tree/master/0412-fizz-buzz) |
 ## Simulation
 |  |
