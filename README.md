@@ -9,6 +9,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/rishith3110/Leetcode-problems/tree/master/0128-longest-consecutive-sequence) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/rishith3110/Leetcode-problems/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0496-next-greater-element-i](https://github.com/rishith3110/Leetcode-problems/tree/master/0496-next-greater-element-i) |
+| [1207-unique-number-of-occurrences](https://github.com/rishith3110/Leetcode-problems/tree/master/1207-unique-number-of-occurrences) |
 ## Binary Search
 |  |
 | ------- |
@@ -19,6 +20,7 @@
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/rishith3110/Leetcode-problems/tree/master/0128-longest-consecutive-sequence) |
 | [0496-next-greater-element-i](https://github.com/rishith3110/Leetcode-problems/tree/master/0496-next-greater-element-i) |
+| [1207-unique-number-of-occurrences](https://github.com/rishith3110/Leetcode-problems/tree/master/1207-unique-number-of-occurrences) |
 ## Stack
 |  |
 | ------- |
