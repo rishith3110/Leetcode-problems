@@ -46,6 +46,7 @@
 ## String
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/rishith3110/Leetcode-problems/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/rishith3110/Leetcode-problems/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0392-is-subsequence](https://github.com/rishith3110/Leetcode-problems/tree/master/0392-is-subsequence) |
 | [0412-fizz-buzz](https://github.com/rishith3110/Leetcode-problems/tree/master/0412-fizz-buzz) |
@@ -105,6 +106,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/rishith3110/Leetcode-problems/tree/master/0022-generate-parentheses) |
 | [0392-is-subsequence](https://github.com/rishith3110/Leetcode-problems/tree/master/0392-is-subsequence) |
 ## Greedy
 |  |
@@ -114,4 +116,12 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/rishith3110/Leetcode-problems/tree/master/0015-3sum) |
+## Backtracking
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/rishith3110/Leetcode-problems/tree/master/0022-generate-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/rishith3110/Leetcode-problems/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
