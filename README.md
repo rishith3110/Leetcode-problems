@@ -38,10 +38,12 @@
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/rishith3110/Leetcode-problems/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rishith3110/Leetcode-problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0392-is-subsequence](https://github.com/rishith3110/Leetcode-problems/tree/master/0392-is-subsequence) |
 ## String
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/rishith3110/Leetcode-problems/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0392-is-subsequence](https://github.com/rishith3110/Leetcode-problems/tree/master/0392-is-subsequence) |
 | [0412-fizz-buzz](https://github.com/rishith3110/Leetcode-problems/tree/master/0412-fizz-buzz) |
 ## String Matching
 |  |
@@ -96,4 +98,8 @@
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/rishith3110/Leetcode-problems/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/rishith3110/Leetcode-problems/tree/master/0226-invert-binary-tree) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0392-is-subsequence](https://github.com/rishith3110/Leetcode-problems/tree/master/0392-is-subsequence) |
 <!---LeetCode Topics End-->
