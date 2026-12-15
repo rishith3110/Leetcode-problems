@@ -26,6 +26,7 @@
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/rishith3110/Leetcode-problems/tree/master/0128-longest-consecutive-sequence) |
 | [0219-contains-duplicate-ii](https://github.com/rishith3110/Leetcode-problems/tree/master/0219-contains-duplicate-ii) |
+| [0383-ransom-note](https://github.com/rishith3110/Leetcode-problems/tree/master/0383-ransom-note) |
 | [0496-next-greater-element-i](https://github.com/rishith3110/Leetcode-problems/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/rishith3110/Leetcode-problems/tree/master/0560-subarray-sum-equals-k) |
 | [1207-unique-number-of-occurrences](https://github.com/rishith3110/Leetcode-problems/tree/master/1207-unique-number-of-occurrences) |
@@ -50,6 +51,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/rishith3110/Leetcode-problems/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/rishith3110/Leetcode-problems/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0383-ransom-note](https://github.com/rishith3110/Leetcode-problems/tree/master/0383-ransom-note) |
 | [0392-is-subsequence](https://github.com/rishith3110/Leetcode-problems/tree/master/0392-is-subsequence) |
 | [0412-fizz-buzz](https://github.com/rishith3110/Leetcode-problems/tree/master/0412-fizz-buzz) |
 ## String Matching
@@ -130,4 +132,8 @@
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/rishith3110/Leetcode-problems/tree/master/0219-contains-duplicate-ii) |
+## Counting
+|  |
+| ------- |
+| [0383-ransom-note](https://github.com/rishith3110/Leetcode-problems/tree/master/0383-ransom-note) |
 <!---LeetCode Topics End-->
