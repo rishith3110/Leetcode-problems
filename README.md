@@ -94,11 +94,13 @@
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/rishith3110/Leetcode-problems/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/rishith3110/Leetcode-problems/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/rishith3110/Leetcode-problems/tree/master/0226-invert-binary-tree) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/rishith3110/Leetcode-problems/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/rishith3110/Leetcode-problems/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/rishith3110/Leetcode-problems/tree/master/0226-invert-binary-tree) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/rishith3110/Leetcode-problems/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -113,6 +115,7 @@
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/rishith3110/Leetcode-problems/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/rishith3110/Leetcode-problems/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/rishith3110/Leetcode-problems/tree/master/0226-invert-binary-tree) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/rishith3110/Leetcode-problems/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -142,4 +145,12 @@
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/rishith3110/Leetcode-problems/tree/master/0383-ransom-note) |
+## Binary Lifting
+|  |
+| ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/rishith3110/Leetcode-problems/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Lowest Common Ancestor
+|  |
+| ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/rishith3110/Leetcode-problems/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 <!---LeetCode Topics End-->
