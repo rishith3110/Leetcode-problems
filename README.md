@@ -10,6 +10,7 @@
 | [0066-plus-one](https://github.com/rishith3110/Leetcode-problems/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/rishith3110/Leetcode-problems/tree/master/0078-subsets) |
 | [0128-longest-consecutive-sequence](https://github.com/rishith3110/Leetcode-problems/tree/master/0128-longest-consecutive-sequence) |
+| [0152-maximum-product-subarray](https://github.com/rishith3110/Leetcode-problems/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/rishith3110/Leetcode-problems/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rishith3110/Leetcode-problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0219-contains-duplicate-ii](https://github.com/rishith3110/Leetcode-problems/tree/master/0219-contains-duplicate-ii) |
@@ -123,6 +124,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/rishith3110/Leetcode-problems/tree/master/0022-generate-parentheses) |
+| [0152-maximum-product-subarray](https://github.com/rishith3110/Leetcode-problems/tree/master/0152-maximum-product-subarray) |
 | [0392-is-subsequence](https://github.com/rishith3110/Leetcode-problems/tree/master/0392-is-subsequence) |
 ## Greedy
 |  |
