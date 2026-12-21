@@ -17,6 +17,7 @@
 | [0219-contains-duplicate-ii](https://github.com/rishith3110/Leetcode-problems/tree/master/0219-contains-duplicate-ii) |
 | [0496-next-greater-element-i](https://github.com/rishith3110/Leetcode-problems/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/rishith3110/Leetcode-problems/tree/master/0560-subarray-sum-equals-k) |
+| [0695-max-area-of-island](https://github.com/rishith3110/Leetcode-problems/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/rishith3110/Leetcode-problems/tree/master/0733-flood-fill) |
 | [0997-find-the-town-judge](https://github.com/rishith3110/Leetcode-problems/tree/master/0997-find-the-town-judge) |
 | [1207-unique-number-of-occurrences](https://github.com/rishith3110/Leetcode-problems/tree/master/1207-unique-number-of-occurrences) |
@@ -83,6 +84,7 @@
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/rishith3110/Leetcode-problems/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/rishith3110/Leetcode-problems/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/rishith3110/Leetcode-problems/tree/master/0695-max-area-of-island) |
 ## Math
 |  |
 | ------- |
@@ -111,6 +113,7 @@
 | [0200-number-of-islands](https://github.com/rishith3110/Leetcode-problems/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/rishith3110/Leetcode-problems/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/rishith3110/Leetcode-problems/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0695-max-area-of-island](https://github.com/rishith3110/Leetcode-problems/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/rishith3110/Leetcode-problems/tree/master/0733-flood-fill) |
 ## Breadth-First Search
 |  |
@@ -120,6 +123,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/rishith3110/Leetcode-problems/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0200-number-of-islands](https://github.com/rishith3110/Leetcode-problems/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/rishith3110/Leetcode-problems/tree/master/0226-invert-binary-tree) |
+| [0695-max-area-of-island](https://github.com/rishith3110/Leetcode-problems/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/rishith3110/Leetcode-problems/tree/master/0733-flood-fill) |
 ## Binary Tree
 |  |
@@ -182,5 +186,6 @@
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/rishith3110/Leetcode-problems/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/rishith3110/Leetcode-problems/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/rishith3110/Leetcode-problems/tree/master/0733-flood-fill) |
 <!---LeetCode Topics End-->
