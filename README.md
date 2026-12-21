@@ -16,6 +16,7 @@
 | [0219-contains-duplicate-ii](https://github.com/rishith3110/Leetcode-problems/tree/master/0219-contains-duplicate-ii) |
 | [0496-next-greater-element-i](https://github.com/rishith3110/Leetcode-problems/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/rishith3110/Leetcode-problems/tree/master/0560-subarray-sum-equals-k) |
+| [0997-find-the-town-judge](https://github.com/rishith3110/Leetcode-problems/tree/master/0997-find-the-town-judge) |
 | [1207-unique-number-of-occurrences](https://github.com/rishith3110/Leetcode-problems/tree/master/1207-unique-number-of-occurrences) |
 ## Binary Search
 |  |
@@ -32,6 +33,7 @@
 | [0383-ransom-note](https://github.com/rishith3110/Leetcode-problems/tree/master/0383-ransom-note) |
 | [0496-next-greater-element-i](https://github.com/rishith3110/Leetcode-problems/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/rishith3110/Leetcode-problems/tree/master/0560-subarray-sum-equals-k) |
+| [0997-find-the-town-judge](https://github.com/rishith3110/Leetcode-problems/tree/master/0997-find-the-town-judge) |
 | [1207-unique-number-of-occurrences](https://github.com/rishith3110/Leetcode-problems/tree/master/1207-unique-number-of-occurrences) |
 ## Stack
 |  |
@@ -164,4 +166,8 @@
 |  |
 | ------- |
 | [0078-subsets](https://github.com/rishith3110/Leetcode-problems/tree/master/0078-subsets) |
+## Graph Theory
+|  |
+| ------- |
+| [0997-find-the-town-judge](https://github.com/rishith3110/Leetcode-problems/tree/master/0997-find-the-town-judge) |
 <!---LeetCode Topics End-->
