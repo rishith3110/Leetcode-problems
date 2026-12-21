@@ -13,6 +13,7 @@
 | [0152-maximum-product-subarray](https://github.com/rishith3110/Leetcode-problems/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/rishith3110/Leetcode-problems/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rishith3110/Leetcode-problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0200-number-of-islands](https://github.com/rishith3110/Leetcode-problems/tree/master/0200-number-of-islands) |
 | [0219-contains-duplicate-ii](https://github.com/rishith3110/Leetcode-problems/tree/master/0219-contains-duplicate-ii) |
 | [0496-next-greater-element-i](https://github.com/rishith3110/Leetcode-problems/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/rishith3110/Leetcode-problems/tree/master/0560-subarray-sum-equals-k) |
@@ -81,6 +82,7 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/rishith3110/Leetcode-problems/tree/master/0128-longest-consecutive-sequence) |
+| [0200-number-of-islands](https://github.com/rishith3110/Leetcode-problems/tree/master/0200-number-of-islands) |
 ## Math
 |  |
 | ------- |
@@ -106,6 +108,7 @@
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/rishith3110/Leetcode-problems/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0200-number-of-islands](https://github.com/rishith3110/Leetcode-problems/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/rishith3110/Leetcode-problems/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/rishith3110/Leetcode-problems/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0733-flood-fill](https://github.com/rishith3110/Leetcode-problems/tree/master/0733-flood-fill) |
@@ -115,6 +118,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/rishith3110/Leetcode-problems/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/rishith3110/Leetcode-problems/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/rishith3110/Leetcode-problems/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0200-number-of-islands](https://github.com/rishith3110/Leetcode-problems/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/rishith3110/Leetcode-problems/tree/master/0226-invert-binary-tree) |
 | [0733-flood-fill](https://github.com/rishith3110/Leetcode-problems/tree/master/0733-flood-fill) |
 ## Binary Tree
@@ -177,5 +181,6 @@
 ## Matrix
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/rishith3110/Leetcode-problems/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/rishith3110/Leetcode-problems/tree/master/0733-flood-fill) |
 <!---LeetCode Topics End-->
