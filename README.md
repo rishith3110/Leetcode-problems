@@ -108,6 +108,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/rishith3110/Leetcode-problems/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/rishith3110/Leetcode-problems/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/rishith3110/Leetcode-problems/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0701-insert-into-a-binary-search-tree](https://github.com/rishith3110/Leetcode-problems/tree/master/0701-insert-into-a-binary-search-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -137,6 +138,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/rishith3110/Leetcode-problems/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/rishith3110/Leetcode-problems/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/rishith3110/Leetcode-problems/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0701-insert-into-a-binary-search-tree](https://github.com/rishith3110/Leetcode-problems/tree/master/0701-insert-into-a-binary-search-tree) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -193,4 +195,8 @@
 | [0200-number-of-islands](https://github.com/rishith3110/Leetcode-problems/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/rishith3110/Leetcode-problems/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/rishith3110/Leetcode-problems/tree/master/0733-flood-fill) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0701-insert-into-a-binary-search-tree](https://github.com/rishith3110/Leetcode-problems/tree/master/0701-insert-into-a-binary-search-tree) |
 <!---LeetCode Topics End-->
