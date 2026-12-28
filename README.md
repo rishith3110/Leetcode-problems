@@ -9,6 +9,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/rishith3110/Leetcode-problems/tree/master/0033-search-in-rotated-sorted-array) |
 | [0066-plus-one](https://github.com/rishith3110/Leetcode-problems/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/rishith3110/Leetcode-problems/tree/master/0078-subsets) |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/rishith3110/Leetcode-problems/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/rishith3110/Leetcode-problems/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/rishith3110/Leetcode-problems/tree/master/0130-surrounded-regions) |
 | [0152-maximum-product-subarray](https://github.com/rishith3110/Leetcode-problems/tree/master/0152-maximum-product-subarray) |
@@ -28,6 +29,7 @@
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/rishith3110/Leetcode-problems/tree/master/0033-search-in-rotated-sorted-array) |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/rishith3110/Leetcode-problems/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/rishith3110/Leetcode-problems/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/rishith3110/Leetcode-problems/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rishith3110/Leetcode-problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
