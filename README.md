@@ -18,6 +18,7 @@
 | [0200-number-of-islands](https://github.com/rishith3110/Leetcode-problems/tree/master/0200-number-of-islands) |
 | [0219-contains-duplicate-ii](https://github.com/rishith3110/Leetcode-problems/tree/master/0219-contains-duplicate-ii) |
 | [0496-next-greater-element-i](https://github.com/rishith3110/Leetcode-problems/tree/master/0496-next-greater-element-i) |
+| [0540-single-element-in-a-sorted-array](https://github.com/rishith3110/Leetcode-problems/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/rishith3110/Leetcode-problems/tree/master/0560-subarray-sum-equals-k) |
 | [0695-max-area-of-island](https://github.com/rishith3110/Leetcode-problems/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/rishith3110/Leetcode-problems/tree/master/0733-flood-fill) |
@@ -30,6 +31,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/rishith3110/Leetcode-problems/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/rishith3110/Leetcode-problems/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rishith3110/Leetcode-problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0540-single-element-in-a-sorted-array](https://github.com/rishith3110/Leetcode-problems/tree/master/0540-single-element-in-a-sorted-array) |
 ## Hash Table
 |  |
 | ------- |
